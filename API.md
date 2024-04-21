@@ -5,8 +5,8 @@
 | API 이름             | URL                          | Method | 요청 파라미터                  | 응답 상태 코드 | 응답 예시         |
 |---------------------|------------------------------|--------|-------------------------------|----------------|------------------|
 | 장바구니 목록 조회    | `/cart/list/{memberId}`      | GET    | `memberId`: 조회할 회원 ID     | 200 OK         | 장바구니 목록     |
-| 장바구니에 상품 추가  | `/cart/add/{memberId}/{productId}` | POST | `memberId`: 회원 ID, `productId`: 상품 ID | 200 OK | 장바구니 목록     |
-| 장바구니에서 상품 삭제| `/cart/delete`               | DELETE | `productsIds`: 상품 ID 리스트 | 204 No Content | -                |
+| 장바구니 상품 추가  | `/cart/add/{memberId}/{productId}` | POST | `memberId`: 회원 ID, `productId`: 상품 ID | 200 OK | 장바구니 목록     |
+| 장바구니 상품 삭제| `/cart/delete`               | DELETE | `productsIds`: 상품 ID 리스트 | 204 No Content | -                |
 
 ## 2. 카테고리 API
 
